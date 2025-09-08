@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitCoach Pro - Votre Coach Personnel</title>
+    <link rel="stylesheet" href="./stylesheets/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">FIT<span class="accent">COACH</span></span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link">Accueil</a>
+                <a href="#about" class="nav-link">À Propos</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#programs" class="nav-link">Programmes</a>
+                <a href="#testimonials" class="nav-link">Témoignages</a>
+                <a href="#contact" class="nav-link nav-cta">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="reveal-text">Transformez</span>
+                <span class="reveal-text">Votre Corps</span>
+                <span class="reveal-text accent">Dépassez vos Limites</span>
+            </h1>
+            <p class="hero-subtitle">Coach sportif certifié avec 10 ans d'expérience</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Commencer Maintenant</a>
+                <a href="#programs" class="btn btn-secondary">Voir les Programmes</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="500">0</span>
+                    <span class="stat-label">Clients Satisfaits</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="15">0</span>
+                    <span class="stat-label">Années d'Expérience</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="98">0</span>
+                    <span class="stat-label">% de Réussite</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <div class="image-bg"></div>
+                        <div class="experience-badge">
+                            <span class="badge-number">15+</span>
+                            <span class="badge-text">Années</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-label">À Propos</span>
+                    <h2 class="section-title">Votre Partenaire Fitness</h2>
+                    <p class="about-text">
+                        Passionné par le sport depuis mon plus jeune âge, je suis devenu coach sportif pour aider les autres à atteindre leurs objectifs. Ma méthode combine expertise technique, motivation et suivi personnalisé.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <span>Diplômé d'État</span>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <span>Nutrition Sportive</span>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <span>Préparation Mentale</span>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <span>Suivi Personnalisé</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">En Savoir Plus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Services</span>
+                <h2 class="section-title">Ce Que Je Propose</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                    <h3>Coaching Personnel</h3>
+                    <p>Entraînement sur-mesure adapté à vos objectifs et votre niveau</p>
+                    <ul class="service-features">
+                        <li>Programme personnalisé</li>
+                        <li>Suivi hebdomadaire</li>
+                        <li>Ajustements réguliers</li>
+                    </ul>
+                </div>
+                <div class="service-card featured">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3>Cours Collectifs</h3>
+                    <p>Sessions dynamiques en petit groupe pour plus de motivation</p>
+                    <ul class="service-features">
+                        <li>Maximum 8 personnes</li>
+                        <li>Ambiance motivante</li>
+                        <li>Tarifs avantageux</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 11l3 3L22 4"></path>
+                            <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"></path>
+                        </svg>
+                    </div>
+                    <h3>Coaching en Ligne</h3>
+                    <p>Suivez votre programme où que vous soyez avec un suivi digital</p>
+                    <ul class="service-features">
+                        <li>Application mobile</li>
+                        <li>Vidéos explicatives</li>
+                        <li>Support 7j/7</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Programmes</span>
+                <h2 class="section-title">Choisissez Votre Objectif</h2>
+            </div>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-header">
+                        <h3>Perte de Poids</h3>
+                        <span class="program-duration">12 semaines</span>
+                    </div>
+                    <div class="program-content">
+                        <p>Programme complet pour perdre du poids de façon durable</p>
+                        <ul class="program-features">
+                            <li>Cardio intensif</li>
+                            <li>Circuit training</li>
+                            <li>Plan nutritionnel</li>
+                            <li>-5 à -10kg garantis</li>
+                        </ul>
+                        <div class="program-price">
+                            <span class="price-label">À partir de</span>
+                            <span class="price-value">89€/mois</span>
+                        </div>
+                        <a href="#contact" class="btn btn-outline">Démarrer</a>
+                    </div>
+                </div>
+                <div class="program-card popular">
+                    <div class="popular-badge">Populaire</div>
+                    <div class="program-header">
+                        <h3>Remise en Forme</h3>
+                        <span class="program-duration">8 semaines</span>
+                    </div>
+                    <div class="program-content">
+                        <p>Retrouvez votre forme physique et votre énergie</p>
+                        <ul class="program-features">
+                            <li>Renforcement global</li>
+                            <li>Cardio progressif</li>
+                            <li>Flexibilité</li>
+                            <li>Bien-être général</li>
+                        </ul>
+                        <div class="program-price">
+                            <span class="price-label">À partir de</span>
+                            <span class="price-value">79€/mois</span>
+                        </div>
+                        <a href="#contact" class="btn btn-primary">Démarrer</a>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-header">
+                        <h3>Prise de Masse</h3>
+                        <span class="program-duration">16 semaines</span>
+                    </div>
+                    <div class="program-content">
+                        <p>Développez votre masse musculaire de manière optimale</p>
+                        <ul class="program-features">
+                            <li>Musculation ciblée</li>
+                            <li>Hypertrophie</li>
+                            <li>Nutrition adaptée</li>
+                            <li>+5 à +8kg de muscle</li>
+                        </ul>
+                        <div class="program-price">
+                            <span class="price-label">À partir de</span>
+                            <span class="price-value">99€/mois</span>
+                        </div>
+                        <a href="#contact" class="btn btn-outline">Démarrer</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Témoignages</span>
+                <h2 class="section-title">Ce Que Disent Mes Clients</h2>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Grâce à ce coaching, j'ai perdu 12kg en 3 mois. Le suivi personnalisé et la motivation constante ont fait toute la différence!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MC</div>
+                        <div class="author-info">
+                            <h4>Marie C.</h4>
+                            <span>Programme Perte de Poids</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Un coach exceptionnel qui sait adapter les exercices à mon niveau. J'ai retrouvé confiance en moi et une forme physique incroyable."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">PD</div>
+                        <div class="author-info">
+                            <h4>Pierre D.</h4>
+                            <span>Programme Remise en Forme</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Les cours collectifs sont super motivants! L'ambiance est géniale et les résultats sont au rendez-vous. Je recommande à 100%!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SL</div>
+                        <div class="author-info">
+                            <h4>Sophie L.</h4>
+                            <span>Cours Collectifs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Contact</span>
+                <h2 class="section-title">Commençons Votre Transformation</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Prenez Contact</h3>
+                    <p>Première séance découverte offerte! N'hésitez pas à me contacter pour discuter de vos objectifs.</p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Adresse</h4>
+                                <p>123 Rue du Sport, 35000 Rennes</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>contact@fitcoach.fr</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <p>06 12 34 56 78</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/people/Hugo-Cormier/pfbid02sFF472eZt4Ksd7PMuYhPnLtCJuiidFvfjmBokA6jpKyB4uXqQLZGwp1iNi4anNQXl/?locale=fr_FR" target="_blank" class="social-link">Facebook</a>
+                        <a href="https://www.instagram.com/hugo.cmier/" target="_blank" class="social-link">Instagram</a>
+                        <a href="https://fr.linkedin.com/in/hugo-cormier-74351a193?trk=people-guest_people_search-card" target="_blank" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Nom Complet</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" required>
+                        <label for="phone">Téléphone</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="program" required>
+                            <option value="">Choisir un programme</option>
+                            <option value="weight-loss">Perte de Poids</option>
+                            <option value="fitness">Remise en Forme</option>
+                            <option value="muscle">Prise de Masse</option>
+                            <option value="personal">Coaching Personnel</option>
+                            <option value="group">Cours Collectifs</option>
+                            <option value="online">Coaching en Ligne</option>
+                        </select>
+                        <label for="program">Programme Souhaité</label>
+                    </div>
+                    <div class="form-group full-width">
+                        <textarea id="message" rows="4" required></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">
+                        <span>Envoyer le Message</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-text">FIT<span class="accent">COACH</span></span>
+                    <p>Votre transformation commence aujourd'hui</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">À Propos</a>
+                    <a href="#services">Services</a>
+                    <a href="#programs">Programmes</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FitCoach Pro. Tous droits réservés.</p>
+                <div class="footer-legal">
+                    <a href="#">Mentions Légales</a>
+                    <a href="#">Politique de Confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
